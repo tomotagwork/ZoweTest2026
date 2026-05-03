@@ -1,0 +1,43 @@
+{
+    "$schema": "./zowe.schema.json",
+    "profiles": {
+        "odeinst1": {
+            "properties": {
+                "host": "odeinst1"
+            },
+            "profiles": {
+                "zosmf": {
+                    "type": "zosmf",
+                    "properties": {
+                        "port": 10443,
+                        "encoding": "IBM-939"
+                    }
+                },
+                "ssh": {
+                    "type": "ssh",
+                    "properties": {
+                        "port": 2022,
+                        "user": "DEV01",
+                        "privateKey": "C:\\Users\\TomohiroTaguchi\\.ssh\\eeZdev_ISECloud\\id_rsa_DEV01"
+                    }
+                }
+            }
+        },
+        "my_base": {
+            "type": "base",
+            "properties": {
+                "rejectUnauthorized": false
+            },
+            "secure": [
+                "user",
+                "password"
+            ]
+        }
+    },
+    "defaults": {
+        "zosmf": "odeinst1.zosmf",
+        "base": "my_base"
+    },
+    "autoStore": true,
+    "plugins": []
+}

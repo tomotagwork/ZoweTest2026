@@ -1,0 +1,8 @@
+logs
+target
+output
+.project
+*.tgz
+*.zip
+*.cee
+*.pci

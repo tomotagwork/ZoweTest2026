@@ -1,0 +1,31 @@
+{
+    "zopeneditor.userbuild.userSettings": {
+        "dbbWorkspace": "/u/DEV01/projects",
+        "dbbHlq": "DEV01.DBB",
+        "dbbDefaultZappProfile": "zBuilder-userbuild",
+        "localLogDir": "dbb_logs"
+    },
+    "zopeneditor.zowe": {
+        "defaultCliProfile": "odeinst1.zosmf",
+        "defaultSshCliProfile": "odeinst1.ssh"
+    },
+    // "zowe.logger": "情報",
+    "yaml.schemas": {
+        "./applicationConfigurationSchema.json": [
+            "dbb-app.yaml",
+            "MortgageApplication/**-app.yaml"
+        ],
+        "./buildConfigurationSchema.json": [
+            "dbb-build.yaml",
+            "Languages.yaml",
+            "Cobol.yaml",
+            "Assembler.yaml",
+            "BMS.yaml",
+            "CobolTestcase.yaml",
+            "Db2Binds.yaml",
+            "LinkEdit.yaml",
+            "PLI.yaml"
+        ]
+
+    }
+}

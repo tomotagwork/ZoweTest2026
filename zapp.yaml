@@ -1,0 +1,43 @@
+
+name: ZoweTest2026
+description: Zowe Explorer and Z Open Editor Test
+version: 6.3.0
+author:
+  name: ISE
+
+propertyGroups:
+  - name: cobol-copybooks
+    language: cobol
+    libraries:
+      - name: syslib
+        type: local
+        locations:
+          - '**/copybook'
+          - '**/copybook2'
+  - name: pl1-includes
+    language: pl1
+    compilerOptions: "NOT('¬~')"
+    libraries:
+      - name: syslib
+        type: local
+        locations:
+          - '**/INCLUDES'
+
+profiles:
+  # User build profile example, requires IBM Dependency-Based Build v3.0.3
+  - name: zBuilder-userbuild
+    type: dbb
+    settings:
+      command: "$DBB_HOME/bin/dbb -DBB_DAEMON_HOST 127.0.0.1 -DBB_DAEMON_PORT 8180 build"
+      lifecycle: user
+      lifecycleArgs:
+        - "--hlq ${dbbHlq}"
+        - "--verbose"
+        - "--errPrefix ${errPrefix}" # will be ignored if Advanced Features are not available
+      additionalDependencies:
+        - "dbb-app.yaml"
+      logFilePatterns:
+        - "*.log"
+        - "BuildReport.html"
+        - "*.json"
+
