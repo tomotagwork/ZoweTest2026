@@ -1,0 +1,186 @@
+Step 1: CRRZG5206I 高度な機能がアンロックされているかチェックする
+=====================
+Step 2: CRRZG5207I ユーザービルドがローカルファイルから実行されることを確認する
+CRRZG5231I 実行中 User Build...
+CRRZG5232I c:\y\VSCode_workspace\ZoweTest2026としてローカル・ルート・ワークスペース・パスを識別しました
+---------------------
+Step 3: CRRZG5209I すべての設定をチェックする
+CRRZG5234I ユーザー設定 dbbDefaultZappProfile: **zBuilder-userbuild**
+CRRZG5235I User Settingsに定義されているzBuilder-userbuildというZAPPプロファイルから設定を読み込みます
+---------------------
+CRRZG5238I ユーザー設定をチェックしています...
+CRRZG5239I ユーザー設定は、VS Codeの設定内の「 "zopeneditor.userbuild.userSettings" 」で定義する必要があります
+    dbbWorkspace: /u/DEV01/projects
+    dbbHlq: DEV01.DBB
+    dbbLogDir: CRRZG5244W **オプション設定がありません**
+    dbbDefaultZappProfile: zBuilder-userbuild
+    localLogDir: dbb_logs
+CRRZG5503I 直接依存関係および追加依存関係のアップロードキューは、最大 5 件の並列アップロードを実行するように設定されています。 この値は、ユーザー設定の「 zopeneditor.zowe。 {maximumParallelFileUploads} 」で変更できます。
+CRRZG5229I このプログラムでは、 "c:\y\VSCode_workspace\ZoweTest2026\.gitattributes" にある.gitattributes ファイルを使用しています。 依存関係が他の Git リポジトリから取得される場合、それらのリポジトリの.gitattributesが使用されます。
+---------------------
+Step 4: CRRZG5210I エラーのためのプロファイルのテスト
+CRRZG5272I zopeneditor.zowe の設定で odeinst1.zosmf として指定されているデフォルトの Zowe CLI プロファイル。 プロフィールをロードしてみる。
+CRRZG5275I Zoweプロファイルを使用 odeinst1.zosmf
+CRRZG5281I ssh プロファイル odeinst1.ssh を使用しています
+
+CRRZG5286I SSH プロファイルodeinst1.sshが接続できるか確認しています：
+CRRZG5287I 接続に成功しました。
+
+Step 5: CRRZG5212I 依存関係の追加アップロード
+CRRZG5247I ビルド・ファイルのワークスペース内にマッチした、追加の依存関係をアップロードしています ...
+CRRZG5245I dbb-app.yamlのマッチングファイル 
+c:\y\VSCode_workspace\ZoweTest2026\dbb-app.yaml
+CRRZG5174I ファイル のエンコーディングが指定されていません。 c:\\y\\VSCode_workspace\\ZoweTest2026\\dbb-app.yaml デフォルトエンコーディングの割り当て utf-8
+CRRZG5261I ファイル c:\y\VSCode_workspace\ZoweTest2026\dbb-app.yaml を /u/DEV01/projects/ZoweTest2026/dbb-app.yaml にエンコーディング utf-8 でアップロードしています
+CRRZG5281I ssh プロファイル odeinst1.ssh を使用しています
+CRRZG5283I SSHコマンドを実行しています：
+chtag -tc utf-8 '/u/DEV01/projects/ZoweTest2026/dbb-app.yaml' です。
+$
+Step 6: CRRZG5213I 番組ソースコードのアップロード
+CRRZG5283I SSHコマンドを実行しています：
+mkdir -p '/u/DEV01/projects/ZoweTest2026/Test01/cobol' です。
+$
+CRRZG5261I ファイル c:\y\VSCode_workspace\ZoweTest2026\Test01\cobol\TSUB02.cbl を /u/DEV01/projects/ZoweTest2026/Test01/cobol/TSUB02.cbl にエンコーディング ibm-1047 でアップロードしています
+CRRZG5281I ssh プロファイル odeinst1.ssh を使用しています
+CRRZG5283I SSHコマンドを実行しています：
+chtag -tc ibm-1047 '/u/DEV01/projects/ZoweTest2026/Test01/cobol/TSUB02.cbl' です。
+$
+CRRZG5214I ビルドファイルの依存関係を取得しています。
+Step 7: CRRZG5215I ビルドファイルのメタデータを要求する
+Step 8: CRRZG5216Iコピー本のリスト取得
+Step 9: CRRZG5217I コピー本のアップロード
+CRRZG5253I 2のローカルインクルードファイルが見つかりました：
+c:\y\VSCode_workspace\ZoweTest2026\Test01\copybook\CPPARM02.cpy
+c:\y\VSCode_workspace\ZoweTest2026\Test01\copydir\copybook2\CPPARM22.cpy
+CRRZG5283I SSHコマンドを実行しています：
+mkdir -p '/u/DEV01/projects/ZoweTest2026/Test01/copybook' '/u/DEV01/projects/ZoweTest2026/Test01/copydir/copybook2' です。
+$
+CRRZG5261I ファイル c:\y\VSCode_workspace\ZoweTest2026\Test01\copybook\CPPARM02.cpy を /u/DEV01/projects/ZoweTest2026/Test01/copybook/CPPARM02.cpy にエンコーディング ibm-1047 でアップロードしています
+CRRZG5261I ファイル c:\y\VSCode_workspace\ZoweTest2026\Test01\copydir\copybook2\CPPARM22.cpy を /u/DEV01/projects/ZoweTest2026/Test01/copydir/copybook2/CPPARM22.cpy にエンコーディング ibm-1047 でアップロードしています
+CRRZG5281I ssh プロファイル odeinst1.ssh を使用しています
+CRRZG5283I SSHコマンドを実行しています：
+chtag -tc ibm-1047 '/u/DEV01/projects/ZoweTest2026/Test01/copybook/CPPARM02.cpy' です。
+CRRZG5281I ssh プロファイル odeinst1.ssh を使用しています
+CRRZG5283I SSHコマンドを実行しています：
+chtag -tc ibm-1047 '/u/DEV01/projects/ZoweTest2026/Test01/copydir/copybook2/CPPARM22.cpy' です。
+$
+Step 10: CRRZG5218I ビルドタイムスタンプキャッシュの設定
+---------------------
+Step 11: CRRZG5219I 依存ファイルの処理
+Step 12: CRRZG5222I ビルドスクリプトの起動
+CRRZG5283I SSHコマンドを実行しています：
+$DBB_HOME/bin/dbb -DBB_DAEMON_HOST 127.0.0.1 -DBB_DAEMON_PORT 8180 build user --hlq DEV01.DBB --verbose --errPrefix U9340980 '/u/DEV01/projects/ZoweTest2026/Test01/cobol/TSUB02.cbl' です。
+$ -----------------------STARTING EXECUTION-------------------------
+IBM Dependency Based Build 3.0.3
+
+BUILD
+Loading build configuration at '/u/ibmuser/dbb/build/dbb-build.yaml'.
+Loading application configuration at '/u/DEV01/projects/ZoweTest2026/dbb-app.yaml'.
+Lifecycle: user
+> Build start at 20260503.115852.121
+> Started by 'DEV01' on 'VS01'
+> Creating pre-defined variables:
+  - APP_DIR: /u/DEV01/projects/ZoweTest2026
+  - APP_DIR_NAME: ZoweTest2026
+  - APPLICATION: zopeneditor-sample
+  - HLQ: DEV01.DBB
+  - LIFECYCLE: user
+  - LOGS: /u/DEV01/projects/ZoweTest2026/logs
+  - STATUS: 0
+  - SYSNAME: VS01
+  - SYSPLEX: LOCAL
+  - USER: DEV01
+  - WORKSPACE: /u/DEV01/projects
+Task: Start
+> Setting source directory 'ZoweTest2026'
+> Deleting existing logs directory '/u/DEV01/projects/ZoweTest2026/logs'
+> Creating logs directory '/u/DEV01/projects/ZoweTest2026/logs'
+Task: ScannerInit
+> Initializing default scanner 'Assembler' with extensions '[asm, mac]'
+> Initializing default scanner 'C' with extensions '[c, h]'
+> Initializing default scanner 'COBOL' with extensions '[cbl, cpy]'
+> Initializing default scanner 'C++' with extensions '[cpp, hpp]'
+> Initializing default scanner 'PL/I' with extensions '[pli, inc]'
+> Initializing default scanner 'REXX' with extensions '[rexx, rex]'
+> Initializing default scanner 'UnitTest' with extensions '[bzucfg]'
+Task: FileAnalysis
+> Task variables:
+  - buildListFileExtension: txt
+> Adding source file 'ZoweTest2026/Test01/cobol/TSUB02.cbl' to source list
+Stage: Languages
+Language: Transfer
+> No files to process for language: Transfer.
+Language: BMS
+> No files to process for language: BMS.
+Language: Cobol
+> Building 'ZoweTest2026/Test01/cobol/TSUB02.cbl'
+> File attributes: [LANGUAGE: COB, IS_CICS: false, IS_DLI: false, IS_MQ: false, IS_SQL: false]
+> Step: copySrc
+    > Type: copy
+> Copy source '/u/DEV01/projects/ZoweTest2026/Test01/cobol/TSUB02.cbl' to target '//'DEV01.DBB.COBOL(TSUB02)''
+> Copy dependency 'CPPARM02' from file 'ZoweTest2026/Test01/copybook/CPPARM02.cpy' to dataset 'DEV01.DBB.COPY(CPPARM02)'
+> Copy dependency 'CPPARM22' from file 'ZoweTest2026/Test01/copydir/copybook2/CPPARM22.cpy' to dataset 'DEV01.DBB.COPY(CPPARM22)'
+> RC=0
+> Step: compile
+> Type: mvs
+> Execute pgm: IGYCRCTL, parm: ADATA,EX(ADX(ELAXMGUX))
+> RC=0
+  > Step: linkEdit
+    > Type: mvs
+    > Execute pgm: IEWBLINK, parm: MAP,RENT
+> RC=0
+Language: CobolTestcase
+> No files to process for language: CobolTestcase.
+Language: CPP
+> No files to process for language: CPP.
+Language: Assembler
+> No files to process for language: Assembler.
+Language: PLI
+> No files to process for language: PLI.
+Language: LinkEdit
+> No files to process for language: LinkEdit.
+Language: REXX
+> No files to process for language: REXX.
+Task: UnitTest
+> No files to process.
+Task: Finish
+> Writing build report data to "/u/DEV01/projects/ZoweTest2026/logs/BuildReport.json"
+> Writing build report to "/u/DEV01/projects/ZoweTest2026/logs/BuildReport.html"
+> Writing build list to "/u/DEV01/projects/ZoweTest2026/logs/buildList.txt"
+> Build ended at 20260503.115903.940
+> Duration of build : 00 min, 11 sec
+> Total files processed : 1
+> Build Status : CLEAN
+__RC=0__
+Step 13: CRRZG5225I ハンドリング問題ビュー
+CRRZG5182I 情報のため、ユーザー構築コンパイル・メッセージ・データ・セットをチェックしています。
+Step 14: CRRZG5226I ログのダウンロード
+CRRZG5265I "/u/DEV01/projects/ZoweTest2026/logs"のユーザビルドログを探しています。
+CRRZG5281I ssh プロファイル odeinst1.ssh を使用しています
+CRRZG5283I SSHコマンドを実行しています：
+/bin/find /u/DEV01/projects/ZoweTest2026/logs -type f -name '*.log' です。
+$ /u/DEV01/projects/ZoweTest2026/logs/compile-TSUB02.cbl.log
+/u/DEV01/projects/ZoweTest2026/logs/linkEdit-TSUB02.cbl.log
+CRRZG5281I ssh プロファイル odeinst1.ssh を使用しています
+CRRZG5283I SSHコマンドを実行しています：
+/bin/find /u/DEV01/projects/ZoweTest2026/logs -type f -name 'BuildReport.html' です。
+$ /u/DEV01/projects/ZoweTest2026/logs/BuildReport.html
+CRRZG5281I ssh プロファイル odeinst1.ssh を使用しています
+CRRZG5283I SSHコマンドを実行しています：
+/bin/find /u/DEV01/projects/ZoweTest2026/logs -type f -name '*.json' です。
+$ /u/DEV01/projects/ZoweTest2026/logs/BuildReport.json
+/u/DEV01/projects/ZoweTest2026/logs/RuntimeReport.json
+CRRZG5281I ssh プロファイル odeinst1.ssh を使用しています
+CRRZG5283I SSHコマンドを実行しています：
+/bin/find /u/DEV01/projects/ZoweTest2026/logs -type f -name '*.txt' です。
+$ /u/DEV01/projects/ZoweTest2026/logs/buildList.txt
+CRRZG5395I 以下のログファイルが見つかった： /u/DEV01/projects/ZoweTest2026/logs/compile-TSUB02.cbl.log, /u/DEV01/projects/ZoweTest2026/logs/linkEdit-TSUB02.cbl.log, /u/DEV01/projects/ZoweTest2026/logs/BuildReport.html, /u/DEV01/projects/ZoweTest2026/logs/BuildReport.json, /u/DEV01/projects/ZoweTest2026/logs/RuntimeReport.json, /u/DEV01/projects/ZoweTest2026/logs/buildList.txt
+CRRZG5266I ログファイルが見つかりました：6 です
+CRRZG5267I c:\y\VSCode_workspace\ZoweTest2026\dbb_logsにログをダウンロードしています
+CRRZG5268I ログファイル /u/DEV01/projects/ZoweTest2026/logs/compile-TSUB02.cbl.log をダウンロードしています。 バイナリ：false です
+CRRZG5268I ログファイル /u/DEV01/projects/ZoweTest2026/logs/linkEdit-TSUB02.cbl.log をダウンロードしています。 バイナリ：false です
+CRRZG5268I ログファイル /u/DEV01/projects/ZoweTest2026/logs/BuildReport.html をダウンロードしています。 バイナリ：true です
+CRRZG5268I ログファイル /u/DEV01/projects/ZoweTest2026/logs/BuildReport.json をダウンロードしています。 バイナリ：true です
+CRRZG5268I ログファイル /u/DEV01/projects/ZoweTest2026/logs/RuntimeReport.json をダウンロードしています。 バイナリ：true です
+CRRZG5268I ログファイル /u/DEV01/projects/ZoweTest2026/logs/buildList.txt をダウンロードしています。 バイナリ：false です
+CRRZG5270I c:\y\VSCode_workspace\ZoweTest2026\dbb_logs への のログファイル のダウンロードに成功した。 6 6

@@ -40,4 +40,5 @@ profiles:
         - "*.log"
         - "BuildReport.html"
         - "*.json"
+        - "*.txt"
 
