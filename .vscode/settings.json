@@ -27,5 +27,6 @@
             "PLI.yaml"
         ]
 
-    }
+    },
+    "zopeneditor.mcp.enabled": false
 }
